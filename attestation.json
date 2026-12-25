@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorautomne",
   "repo": "NDesumeur/neodex-plugin-decor-automne",
-  "version": "1.0.0",
-  "sha256": "7432adc98d74200e1c00ec325a02f71a8c612606adee494cb9a8531c302445ef",
-  "approvedAt": "2026-11-22T19:05:25.736Z",
+  "version": "1.1.0",
+  "sha256": "cb8c1284d0208d95eecbefabc1c5adfb39debaca699412aece3d22c6b72f3a74",
+  "approvedAt": "2026-12-25T02:28:41.922Z",
   "neobase": ">=4.1.0",
-  "signature": "RoAYwXFIVJlrzvCgZdvl0UL8iZPLUKAfP5/BoeGoMuMgQPPOGTaZktiIR2emn3gfo7P7EYVba5/20S3nPC3QCg=="
+  "signature": "71FtihSY9QUGSK7h3s3YKqKJXX78u7r4YMKAbk/idkeFEjQq8sFLdo0JceyFZckgKrJuYSLM/OGYol1nVvGMCg=="
 }
